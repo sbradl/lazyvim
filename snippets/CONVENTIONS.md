@@ -42,6 +42,6 @@ shared concept, add a row here first.
 Not every language has every concept — only applicable ones are defined per file.
 Language-specific one-offs may use any trigger not listed above.
 
-Files rebuilt to this convention: `go, cs, typescript, javascript, lua, elixir,
-powershell, shell, heex`. Other files (`html, css, sql, markdown, ...`) predate
+Files rebuilt to this convention: `go, cs, kotlin, typescript, javascript, lua,
+elixir, powershell, shell, heex`. Other files (`html, css, sql, markdown, ...`) predate
 this and are unreviewed.

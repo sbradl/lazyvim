@@ -1,0 +1,260 @@
+{
+  "function": {
+    "prefix": "fn",
+    "body": [
+      "fun ${1:name}(${2:args}): ${3:Unit} {",
+      "\t$0",
+      "}"
+    ],
+    "description": "function"
+  },
+  "private function": {
+    "prefix": "pfn",
+    "body": [
+      "private fun ${1:name}(${2:args}): ${3:Unit} {",
+      "\t$0",
+      "}"
+    ],
+    "description": "private function"
+  },
+  "lambda": {
+    "prefix": "afn",
+    "body": [
+      "{ ${1:args} -> ${0} }"
+    ],
+    "description": "lambda"
+  },
+  "constructor": {
+    "prefix": "ctor",
+    "body": [
+      "constructor(${1:args}) : this(${2:params}) {",
+      "\t$0",
+      "}"
+    ],
+    "description": "secondary constructor"
+  },
+  "class": {
+    "prefix": "cls",
+    "body": [
+      "class ${1:Name}(${2:params}) {",
+      "\t$0",
+      "}"
+    ],
+    "description": "class"
+  },
+  "interface": {
+    "prefix": "iface",
+    "body": [
+      "interface ${1:Name} {",
+      "\t$0",
+      "}"
+    ],
+    "description": "interface"
+  },
+  "data class": {
+    "prefix": "struct",
+    "body": [
+      "data class ${1:Name}(${2:val value: String})"
+    ],
+    "description": "data class"
+  },
+  "enum": {
+    "prefix": "enum",
+    "body": [
+      "enum class ${1:Name} {",
+      "\t$0",
+      "}"
+    ],
+    "description": "enum class"
+  },
+  "variable": {
+    "prefix": "var",
+    "body": [
+      "var ${1:name} = ${2:value}"
+    ],
+    "description": "mutable variable"
+  },
+  "private field": {
+    "prefix": "pvar",
+    "body": [
+      "private var ${1:name}: ${2:Type} = ${3:value}"
+    ],
+    "description": "private property"
+  },
+  "constant": {
+    "prefix": "const",
+    "body": [
+      "val ${1:name} = ${2:value}"
+    ],
+    "description": "immutable binding"
+  },
+  "if": {
+    "prefix": "if",
+    "body": [
+      "if (${1:cond}) {",
+      "\t$0",
+      "}"
+    ],
+    "description": "if"
+  },
+  "if else": {
+    "prefix": "ife",
+    "body": [
+      "if (${1:cond}) {",
+      "\t$2",
+      "} else {",
+      "\t$0",
+      "}"
+    ],
+    "description": "if / else"
+  },
+  "else if": {
+    "prefix": "eif",
+    "body": [
+      "else if (${1:cond}) {",
+      "\t$0",
+      "}"
+    ],
+    "description": "else if"
+  },
+  "when": {
+    "prefix": "sw",
+    "body": [
+      "when (${1:expr}) {",
+      "\t${2:val} -> $0",
+      "\telse -> ${3:{\\}}",
+      "}"
+    ],
+    "description": "when"
+  },
+  "for": {
+    "prefix": "for",
+    "body": [
+      "for (${1:i} in 0 until ${2:n}) {",
+      "\t$0",
+      "}"
+    ],
+    "description": "for loop"
+  },
+  "for in": {
+    "prefix": "forr",
+    "body": [
+      "for (${1:item} in ${2:collection}) {",
+      "\t$0",
+      "}"
+    ],
+    "description": "for ... in"
+  },
+  "while": {
+    "prefix": "wh",
+    "body": [
+      "while (${1:cond}) {",
+      "\t$0",
+      "}"
+    ],
+    "description": "while"
+  },
+  "try": {
+    "prefix": "try",
+    "body": [
+      "try {",
+      "\t$1",
+      "} catch (${2:e}: ${3:Exception}) {",
+      "\t$0",
+      "}"
+    ],
+    "description": "try / catch"
+  },
+  "try finally": {
+    "prefix": "tryf",
+    "body": [
+      "try {",
+      "\t$1",
+      "} catch (${2:e}: ${3:Exception}) {",
+      "\t$4",
+      "} finally {",
+      "\t$0",
+      "}"
+    ],
+    "description": "try / catch / finally"
+  },
+  "throw": {
+    "prefix": "throw",
+    "body": [
+      "throw ${1:IllegalStateException}(${2:\"message\"})"
+    ],
+    "description": "throw"
+  },
+  "import": {
+    "prefix": "imp",
+    "body": [
+      "import ${1:package}"
+    ],
+    "description": "import"
+  },
+  "print": {
+    "prefix": "log",
+    "body": [
+      "println(${1:\"msg\"})"
+    ],
+    "description": "print line"
+  },
+  "print var": {
+    "prefix": "logv",
+    "body": [
+      "println(\"${1:v} = \\$${1:v}\")"
+    ],
+    "description": "print variable"
+  },
+  "printf": {
+    "prefix": "logf",
+    "body": [
+      "println(${1:\"%s\"}.format(${2:args}))"
+    ],
+    "description": "formatted print"
+  },
+  "return": {
+    "prefix": "ret",
+    "body": [
+      "return ${0}"
+    ],
+    "description": "return"
+  },
+  "test": {
+    "prefix": "test",
+    "body": [
+      "@Test",
+      "fun ${1:name}() {",
+      "\t$0",
+      "}"
+    ],
+    "description": "test function"
+  },
+  "suite": {
+    "prefix": "suite",
+    "body": [
+      "class ${1:Name}Test {",
+      "\t$0",
+      "}"
+    ],
+    "description": "test class"
+  },
+  "generic function": {
+    "prefix": "gfn",
+    "body": [
+      "fun <${1:T}> ${2:name}(${3:arg}: ${1:T}): ${4:Unit} {",
+      "\t$0",
+      "}"
+    ],
+    "description": "generic function"
+  },
+  "main": {
+    "prefix": "main",
+    "body": [
+      "fun main() {",
+      "\t$0",
+      "}"
+    ],
+    "description": "main function"
+  }
+}
