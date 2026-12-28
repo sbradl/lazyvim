@@ -20,3 +20,5 @@ vim.o.winborder = "rounded"
 if vim.fn.has("win32") == 1 and vim.fn.executable("pwsh.exe") == 1 then
   vim.o.shell = "pwsh.exe"
 end
+
+require("config.remote_clipboard").setup()
